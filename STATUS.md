@@ -70,7 +70,9 @@ bukan bentuk hidden test yang valid; tidak dikejar lebih jauh.
 ## Repo
 
 - Git lokal: init + commit di direktori entri (tanpa gh, tanpa push).
-- Commit final: c8f33c3
+- Commit kode: c539e40 (berisi main.py, README, LICENSE, owner.json,
+  STATUS.md). HEAD final = commit di bawah ini, hanya menambah baris SHA
+  ini di STATUS.md; submit memakai HEAD.
 - File yang di-commit: main.py, README.md, LICENSE, .makefun/owner.json,
   STATUS.md. Direktori kit/ TIDAK di-commit (dicek via git ls-files).
 - README: tiga badge live make.fun + footer referral ?ref=aa4mcy45.
